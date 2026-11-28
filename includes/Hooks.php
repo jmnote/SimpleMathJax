@@ -4,9 +4,9 @@ namespace MediaWiki\Extension\SimpleMathJax;
 
 use MediaWiki\Html\Html;
 use MediaWiki\MediaWikiServices;
+use MediaWiki\Parser\Parser;
+use MediaWiki\Parser\PPFrame;
 use MediaWiki\Parser\Sanitizer;
-use Parser;
-use PPFrame;
 
 class Hooks {
 	private static array $allowedAttributes = [];
